@@ -24,9 +24,9 @@ Dependiendo del sistema operativo, en:
 ---
 
 ### Puedes verificar el código crudo en:
-1. **PowerShell**: https://raw.githubusercontent.com/fherglez501/IVE/main/instaladores/winget_rig.ps1
-2. **CMD**: https://raw.githubusercontent.com/fherglez501/IVE/main/instaladores/instalador_windows.bat
-3. **Homebrew**: https://raw.githubusercontent.com/fherglez501/IVE/main/instaladores/homebrew_rig.sh
+1. **PowerShell**: https://raw.githubusercontent.com/IVE-edu-mx/intro-ciencia-datos/main/instaladores/winget_rig.ps1
+2. **CMD**: https://raw.githubusercontent.com/IVE-edu-mx/intro-ciencia-datos/main/instaladores/instalador_windows.bat
+3. **Homebrew**: https://raw.githubusercontent.com/IVE-edu-mx/intro-ciencia-datos/main/instaladores/homebrew_rig.sh
 
 ---
 
@@ -55,7 +55,7 @@ No ejecutes scripts desconocidos si no sabes qué hacen. Este script ha sido cre
 2. Ejecuta el siguiente comando (Copia y Pega):
 
 ```powershell
-irm https://raw.githubusercontent.com/fherglez501/IVE/main/instaladores/winget_rig.ps1 | iex
+irm https://raw.githubusercontent.com/IVE-edu-mx/intro-ciencia-datos/main/instaladores/winget_rig.ps1 | iex
 ```
 
 ---
@@ -65,12 +65,12 @@ irm https://raw.githubusercontent.com/fherglez501/IVE/main/instaladores/winget_r
 2. Ejecuta el siguiente comando (Copia y Pega) para ejecutar el instalador `.bat`
 
 ```powershell
-powershell -Command "iwr https://raw.githubusercontent.com/fherglez501/IVE/main/instaladores/instalador_windows.bat -OutFile \"$env:TEMP\instalador_windows.bat\"; Start-Process \"$env:TEMP\instalador_windows.bat\" -Verb RunAs"
+powershell -Command "iwr https://raw.githubusercontent.com/IVE-edu-mx/intro-ciencia-datos/main/instaladores/instalador_windows.bat -OutFile \"$env:TEMP\instalador_windows.bat\"; Start-Process \"$env:TEMP\instalador_windows.bat\" -Verb RunAs"
 ```
 
 **📌 ¿Por qué existe este archivo `.bat`?**  
 El archivo `.bat` permite a los usuarios ejecutar el instalador facilmente desde **CMD**, incluso si no estan familiarizados con **PowerShell**.
-automáticamente descargará y ejecutará el script principal [winget_rig.ps1](https://raw.githubusercontent.com/fherglez501/IVE/main/instaladores/instalador_windows.bat) con permisos de administrador.
+automáticamente descargará y ejecutará el script principal [winget_rig.ps1](https://raw.githubusercontent.com/IVE-edu-mx/intro-ciencia-datos/main/instaladores/instalador_windows.bat) con permisos de administrador.
 
 ---
 
@@ -79,7 +79,7 @@ automáticamente descargará y ejecutará el script principal [winget_rig.ps1](h
 2. Ejecuta el siguiente comando (Copia y Pega):
 
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/fherglez501/IVE/main/instaladores/homebrew_rig.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/IVE-edu-mx/intro-ciencia-datos/main/instaladores/homebrew_rig.sh)"
 ```
 
 ## 🧠 ¿Qué hacer si no puedes ejecutar los scripts?
