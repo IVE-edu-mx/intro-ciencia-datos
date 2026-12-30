@@ -86,7 +86,7 @@ Docente responsable del curso
 
 ## 📖 ¿Cómo citar este curso?
 
-Aguilera González, J. F. (2025). *Introducción a la Ciencia de Datos con R* (versión 1.0) [Módulo 5 del curso “Técnicas de Monitoreo de Fauna Silvestre”]. Repositorio GitHub. https://github.com/fherglez501/IVE. Curso organizado por el Instituto Veterinario y de Ecología.
+Aguilera González, J. F. (2025). *Introducción a la Ciencia de Datos con R* (versión 1.0) [Módulo 5 del curso “Técnicas de Monitoreo de Fauna Silvestre”]. Repositorio GitHub. https://github.com/IVE-edu-mx/intro-ciencia-datos. Curso organizado por el Instituto Veterinario y de Ecología.
 
 
 👉 También puedes citarlo usando BibTeX: [Ver archivo CITATION.bib](./CITATION.bib)

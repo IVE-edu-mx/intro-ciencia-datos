@@ -1,6 +1,6 @@
 #!/bin/bash
 # Uso: copia y pega este comando en tu terminal (omite el simbolo #): 
-# curl -fsSL https://raw.githubusercontent.com/fherglez501/IVE/main/instaladores/homebrew_rig.sh | bash
+# curl -fsSL https://raw.githubusercontent.com/IVE-edu-mx/intro-ciencia-datos/main/instaladores/homebrew_rig.sh | bash
 
 
 # ---------------------------
